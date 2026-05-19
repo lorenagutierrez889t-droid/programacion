@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lorena Gutiérrez</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:20px;
+        }
+
+        .card{
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(12px);
+            border-radius:25px;
+            overflow:hidden;
+            width:380px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.5);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:scale(1.02);
+        }
+
+        .image-container{
+            width:100%;
+            height:350px;
+            overflow:hidden;
+            background:#111827;
+        }
+
+        .image-container img{
+            width:100%;
+            height:100%;
+            object-fit:cover;
+        }
+
+        .content{
+            padding:25px;
+            text-align:center;
+        }
+
+        h1{
+            font-size:32px;
+            margin-bottom:10px;
+            color:#38bdf8;
+        }
+
+        h2{
+            font-size:20px;
+            margin-bottom:8px;
+            font-weight:normal;
+        }
+
+        p{
+            font-size:16px;
+            color:#d1d5db;
+            margin-top:10px;
+            line-height:1.5;
+        }
+
+        .line{
+            width:80px;
+            height:4px;
+            background:#38bdf8;
+            margin:15px auto;
+            border-radius:10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+
+        <!-- TU FOTO -->
+        <div class="image-container">
+            <img src="lorena foto.jfif" alt="Lorena Gutiérrez">
+        </div>
+
+        <!-- INFORMACIÓN -->
+        <div class="content">
+            <h1>Lorena Gutiérrez</h1>
+
+            <div class="line"></div>
+
+            <h2>Estudiante de Ingeniería Catastral</h2>
+
+            <p>
+                Tecnóloga en Supervisión de Procesos Mineros
+            </p>
+
+            <p>
+                Apasionada por el territorio, la cartografía,
+                la gestión minera y las tecnologías geoespaciales.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
